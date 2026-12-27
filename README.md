@@ -19,7 +19,7 @@ This is an educational and exploratory project using Python.
 
 The original dataset is stored locally and is not uploaded to this repository.
 
-**Dataset source:** [Insert the official dataset publication or TCIA collection link and citation.]
+**Dataset source:** https://www.cancerimagingarchive.net/collection/breast-lesions-usg/?utm_source=chatgpt.com
 
 ## 3. Tools and Technologies
 
